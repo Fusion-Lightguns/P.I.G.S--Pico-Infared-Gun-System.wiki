@@ -1,28 +1,5 @@
 ** DIY Manual Ver 2.13**
- ## Intro 
- 
-P.I.G.S is a open source Pico Infared lightgun system .
-Feel free to mod, fork, create better, complain, reports errors etc.
-
-## FYI
-
-- P.I.G.S is calibrated & configured in "Pause Mode".
-- Pi Pico & Kee Boar 2040 are offically supported.
-- For compiling the code yourself please see [Compiling-Tips](https://github.com/Fusion-Lightguns/P.I.G.S--Pico-Infared-Gun-System/blob/plus/DIY/Compiling-Tips.md)
-
-## Table of Contents:
- - [Intial Setup](#setup)
- - [Parts](#parts)
- - [Pin Outs](#pin-outs)
- - [Building](#building)
- - [IR LED Setup](#ir-led-setup)
- - [Button Layouts](#button-layout)
- - [Calibration](#calibration)
- - [Pause Mode Buttons](#pause-mode-buttons)
-
-
-
-## SETUP
+# SETUP
 - Download the latest release for your board from [releases](https://github.com/Fusion-Lightguns/P.I.G.S--Pico-Gun-System/releases)
 - Grab your Pico or Kee Boar and cord.
 - Press & hold bootloader on Pico. - Then plug it in.
@@ -34,9 +11,9 @@ Feel free to mod, fork, create better, complain, reports errors etc.
 - When gun first plugged in it will auto go into calibrate mode. Calibrate for your screen with [calibrate instructions](#calibration)
 - Download and open GUI if you desire .
 
-## Parts 
+# Parts 
 
-# Required Parts
+## Required Parts
 - **Raspberry Pi Pico**
    * [Raspberry Pi Website](https://www.raspberrypi.com/products/raspberry-pi-pico/), [DFRobot USA](https://www.dfrobot.com/product-2187.html), [Mouser USA](https://www.mouser.com/ProductDetail/Raspberry-Pi/SC0915?qs=T%252BzbugeAwjgnLi4azxXVFA%3D%3D)
 - **DFRobot IR Positioning Camera SEN0158:**
@@ -52,7 +29,7 @@ Feel free to mod, fork, create better, complain, reports errors etc.
      
  - Something to put everything in.
   
-# **Optional Parts:**
+## **Optional Parts:**
 - **Any 12/24V solenoid,** w/ associated relay board.
      * *Requires a DC power extension cable &/or DC pigtail, and a separate adjustable 12-24V power supply.*
      * 12V Solenoid
@@ -63,7 +40,7 @@ Feel free to mod, fork, create better, complain, reports errors etc.
 - **5 way directional switch.**
      - [Aliexpress](https://www.aliexpress.us/item/2255800363581884.html?spm=a2g0o.productlist.main.31.5fbb5705uVfOmJ&algo_pvid=5e3e44d8-eee3-4830-a8fd-5cae76b92e33&aem_p4p_detail=2024050106063318488343800487860009917641&algo_exp_id=5e3e44d8-eee3-4830-a8fd-5cae76b92e33-15&pdp_npi=4%40dis%21USD%210.66%210.66%21%21%210.66%210.66%21%402101ead817145687938005308e7c8a%2110000002851650036%21sea%21US%210%21AB&curPageLogUid=KwYvka6unOI9&utparam-url=scene%3Asearch%7Cquery_from%3A&search_p4p_id=2024050106063318488343800487860009917641_4), [Amazon](https://www.amazon.com/Tactile-Switch-Breakout-Module-Converter/dp/B07YY6VV9Q/ref=sr_1_8?crid=1EM5K5ONZ9NOU&dib=eyJ2IjoiMSJ9.dfU_8mDSc3W-08jjfBsxSNLmiDnGX631haWJq1OH3kj8v6TdSza-vIgSkKGujizkkDOxuXyx8x8WWXUXoNa12zzTVRz7yPEjguQXcZpLNc2IiiTjZ9BltcrTc8xTEeVu6OKLeies_IovWf8CN-s5VuvV1r68pmaBan_IYTGE_yn6aP12nlcyGf1vN_CSJVWvpUAIA2fxDCh9xx1uDLcL-gStQIp-bXQFlgaQj5t3RfY.fUKn-KRqyY08xvITLOAdpzvyeFlfMp6cEl1ls3Jtq8s&dib_tag=se&keywords=5way+tactile+switch&qid=1714568878&sprefix=5+way+tactile+switch%2Caps%2C177&sr=8-8)
 
-## Pin Outs
+# Pin Outs
 ![PICO PINOUT](https://github.com/user-attachments/assets/2802a1c9-61ce-44ab-9f7b-56bff04e6c0d)
 
 ## Building
