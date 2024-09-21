@@ -1,5 +1,5 @@
 
-## Calibration
+## HOw To Calibrate
 
 Easiest way is to open P.I.G.S GUI and calibrate in it.
 
