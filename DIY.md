@@ -1,4 +1,4 @@
-** DIY Manual Ver 2.13**
+** DIY Manual Ver 2.13 **
 # SETUP
 - Download the latest release for your board from [releases](https://github.com/Fusion-Lightguns/P.I.G.S--Pico-Gun-System/releases)
 - Grab your Pico or Kee Boar and cord.
