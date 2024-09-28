@@ -1,4 +1,4 @@
-#IR LED Setup
+# IR LED Setup
 ![2024-09-04_12-43-52_1725468252](https://github.com/user-attachments/assets/4cff72e7-8414-464d-8dbe-29893f62c148)
 
 
