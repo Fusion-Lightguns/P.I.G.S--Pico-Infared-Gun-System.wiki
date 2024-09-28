@@ -1,8 +1,9 @@
 # IR LED Setup
-- [LED IR SETUP](https://github.com/user-attachments/assets/eda321df-f2b3-4665-8428-fc44db491444)
+- Please see [Setup](https://github.com/Fusion-Lightguns/P.I.G.S--Pico-Infared-Gun-System/wiki/Setup) section of this wiki. 
 
 # LED Cases
-_**With cases you have a few choices. **_
+_With cases you have a few choices_
+
 I make a open source [Lightgun LED case](https://www.thingiverse.com/thing:6119123) you can find build video here [Fusion LED Case Install Video](https://www.youtube.com/watch?v=8xgEFVKnlrg)
 
 # DIY LEDS? #
