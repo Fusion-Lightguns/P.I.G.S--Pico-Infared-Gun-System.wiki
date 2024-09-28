@@ -44,4 +44,9 @@
 ![PICO PINOUT](https://github.com/user-attachments/assets/2802a1c9-61ce-44ab-9f7b-56bff04e6c0d)
 
 # Building
-- This is ALOT for for this space lol. So for building instructions see: [Fusion Website DIY](https://www.fusionlightguns.com/diy)
+
+## Supported Models
+- For Models supported by Fusion Lightguns see: [Fusion Website DIY](https://www.fusionlightguns.com/diy)
+
+## General building tips.
+COMING SOON 
