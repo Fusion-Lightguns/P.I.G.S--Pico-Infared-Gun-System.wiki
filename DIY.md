@@ -45,8 +45,78 @@
 
 # Building
 
-## Supported Models
-- For Models supported by Fusion Lightguns see: [Fusion Website DIY](https://www.fusionlightguns.com/diy)
-
 ## General building tips.
 COMING SOON 
+
+## Fusion Mini
+Version 2.00 Instructions 
+
+These instructions support rumble, calibrate, a, b, start, select, reload, and trigger.
+
+Notes
+
+- Heat shrink is adviced on all connections.
+
+- You will have to use use the same gnd for a few things . I suggest trigger, neopixel, camera on thier own gnd.
+
+Ok Lets get started.
+
+- Get your space ready
+- Look everything over get familiar with it . 
+- Grab 3 16mm buttons and the left side of gun & Set buttons in the gun and measure cord will need to pico spot. 
+- Cut & solder wires. 
+- Slide buttons in front two spots.
+- Slide 1 button in back spot. 
+- Use a SMALL bit of glue to secure the buttons in gun lay it flat on table . 
+- Let them dry and slide to the side.
+- Grab all your other electronic parts & right side of gun.
+
+This is where it gets more difficult . If you drink coffee grab a cup lol 
+
+- Measure & cut your wires for buttons . 
+- Solder wires to Pico for everything . A,B,Stat,Select etc.
+- Grab 2 16mm buttons & secure in gun same as others . 
+- Solder the front 16mm button to the "B" wire from earlier. 
+- Grab 2 5mm buttons. (Tall heads), heat shrink, soldering iron all that good stuff.
+- Solder one button to a ground & Reload from earlier. 
+- Solder the other one to the calibrate wire from earlier.
+- Secure reload button behind pump & feed wires in guides.
+- Secure calibrate button by sight on top of gun
+- Grab camera & remove one washer from the camera . 
+Use a SMALL amount of glue hold the washer in gun. 
+-Put part of camera that says top(maybe up) facing up
+- Leave camera in thread DONT get glue on it .
+- Grab micro switch & solder it to trigger and a ground. 
+- Grab your micro usb cord & plug in pico.
+- Feed power/data cord(s) in guide.
+- Mount your Pico
+- Setup a LED setup.  
+- Plug Pico into pc . 
+- Point at led setup.
+- Pick up right side of gun . Act like it was the whole gun. 
+- Make sure up is up and down is down etc. 
+- Twist the camera in the washer if direction is off.
+- After Direction is right set down gun and add small glue to hold camera from spinning.
+- Cut the other micro usb off the 2 way cord. Or separate cord if you went that way. 
+- Solder to DIY motor board or professional motor board. 
+-  Solder motor wire from pico to motor board. 
+- Mount your motor . 
+- Grab left side of gun. 
+- Solder the front button to A wire from earlier.
+- Solder the back button to B wire from earlier.
+- Set trigger in front of Micro switch on right side of gun.
+- Grab all your screws/bolts 
+- Close it up and put screw in it .  
+- A LOT EASIER SAID THEN DONE
+-  Lay right side flat on table put left side on top of it . 
+- I use a little painter tape to hold together then do all screws & remove tape. 
+
+
+## LG-42
+
+COMING SOON 
+
+## Cabela's Top Shot 
+
+COMING SOON
+
