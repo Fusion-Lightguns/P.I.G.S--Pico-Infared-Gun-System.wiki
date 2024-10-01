@@ -1,6 +1,6 @@
 **You need to have  regular mouse plugged in.**
 
-## Calibrate with GUI:
+# Calibrate with GUI
 
 1. Open GUI.
 2. Select COM Port of Lightgun.
@@ -13,7 +13,7 @@
 9. After confirming the calibration is good, enter pause mode and press Start and Select to save the calibration to non-volatile memory. These will be saved, as well as the active profile, to be restored on replug/reboot.
 
 
-## Manual/No GUI Calibration
+# Manual/No GUI Calibration
 
 Press & hold Calibrate to enter pause mode.
 When in pause mode below [Pause Mode Buttons](#pause-mode-buttons) become active.
@@ -25,7 +25,7 @@ When in pause mode below [Pause Mode Buttons](#pause-mode-buttons) become active
 6. Pull the **Trigger** to finish and return to run mode. Values will apply to the currently selected profile in memory.
 7. After confirming the calibration is good, enter pause mode and press Start and Select to save the calibration to non-volatile memory. These will be saved, as well as the active profile, to be restored on replug/reboot.
 
-## Notes:
+# Notes
 
 * Calibration can be cancelled during any step by pressing **Calibrate**. The gun will return to pause mode without saving if you cancel the calibration.
 * Pause Mode can be exited at anytime by pressing **Pump Button**. 
