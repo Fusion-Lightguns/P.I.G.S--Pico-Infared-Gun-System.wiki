@@ -1,6 +1,7 @@
 # Intro 
 
 Welcome to P.I.G.S Wiki !!
+
 P.I.G.S is a open source Pico Infared lightgun system .
 Feel free to mod, fork, create better, complain, reports errors etc.
 
