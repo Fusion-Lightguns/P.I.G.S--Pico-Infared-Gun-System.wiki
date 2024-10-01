@@ -5,7 +5,7 @@
 - Press & hold bootloader on Pico. - Then plug it in.
 - Drag N Drop whichever Player you want to use on that board.
 - Unplug board .
-- Build your lightgun. See more here [Fusion Website DIY](https://www.fusionlightguns.com/diy)
+- Build your lightgun. See more in **Building** at bottom of this page.
 - Secure LED emitters to screen/tv/monitor/whatever.
 - Plug in assembled gun .
 - When gun first plugged in it will auto go into calibrate mode. Calibrate for your screen with [calibrate instructions](#calibration)
