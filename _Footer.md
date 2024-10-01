@@ -1,1 +1,1 @@
-![8_20240930_101404_0007](https://github.com/user-attachments/assets/a5046d62-30eb-4ae9-a998-507878cb5457)
+![Untitled design_20241001_091452_0000](https://github.com/user-attachments/assets/d8973dca-6f78-44de-9a8d-cb01700f01cd)
