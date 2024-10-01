@@ -7,6 +7,8 @@ Coming soon .
 
 # Button Assignment 
 
+## Regular Buttons
+
 **Universal**
 - Trigger - Mouse 1 ----- Gamepad Right Trigger
 - Up ------ Up ---------- Gamepad Down 
