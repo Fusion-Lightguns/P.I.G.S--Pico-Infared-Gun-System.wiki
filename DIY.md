@@ -45,7 +45,7 @@
 
 # Building
 
-## General building tips.
+## General Building Tips
 COMING SOON 
 
 ## Fusion Mini
