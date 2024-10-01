@@ -15,8 +15,3 @@ These are not specifically designed for MAMEHOOKER (though can be used that way)
 _**To interact with the saving, the following codes are provided:**_
 - **X**: Clears the EEPROM, effectively resetting the board to the firmware's builtin defaults.
 - **Xl**: Reads from the EEPROM and prints out all the settings currently saved, mostly for debugging.
-- **Xm.x.y.**: Directly sets certain types [x] of options [y] to the provided value [z].
-x: Setting Type | 0 = Booleans, 1 = Pins, 2 = General Preferences, 3 = TinyUSB Identifier
-y: Setting Entry | Which boolean/pin/preferences to change
-z: Setting Value | The new value to apply to the boolean/pin/pref.
-_These settings need to be committed using the XS save command (except TinyUSB settings, which are committed automatically upon set)._
