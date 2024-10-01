@@ -1,4 +1,11 @@
-## Button Layout
+# Button Layout
+
+## Fusion Mini Layout 
+
+## LG-42 Layout
+Coming soon .
+
+# Button Assignment 
 
 **Universal**
 - Trigger - Mouse 1 ----- Gamepad Right Trigger
@@ -84,4 +91,5 @@ Toggle rumble in software:
   
 Toggle solenoid in software:
 - Press **B** button.
+
 
