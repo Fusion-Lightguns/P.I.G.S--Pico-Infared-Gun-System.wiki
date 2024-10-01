@@ -1,5 +1,6 @@
 
-### Communicating with your board:
+### Communicating with your board
+
 _**These toggles are all prepended with the type code X (capital X), and are as follows (codes in [brackets] means they are optional)**_
 - **XA[L/R]**: Toggles on and off Analog Output mode (v3.0+), making the gun report its position as a joystick X/Y update instead of the mouse. The L/R determines which analog stick axis' that the gun position is output to - L = Left Stick (X/Y), R = Right Stick (Rx/Ry).
 - **XP**: Toggles the gun into and out of Pause Mode.
@@ -10,7 +11,7 @@ _**These toggles are all prepended with the type code X (capital X), and are as 
 - **X#**: (just a capital X followed by a number from 1-4): Sets the gun to that calibration profile number.
 These are not specifically designed for MAMEHOOKER (though can be used that way), so much as for Linux users who have easier access to writing to COM ports via scripting, as no such program exists for non-Windows platforms or outside of Wine.
 
-### Configuring the board settings:
+### Configuring the board settings
 
 _**To interact with the saving, the following codes are provided:**_
 - **X**: Clears the EEPROM, effectively resetting the board to the firmware's builtin defaults.
