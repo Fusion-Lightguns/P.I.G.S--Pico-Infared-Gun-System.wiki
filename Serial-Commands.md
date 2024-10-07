@@ -53,14 +53,17 @@ If you're using this with outputs provided by DemulShooter (make sure Outputs ar
 
 ## How does MAMEHOOKER work?
 
-Games to be hooked into by MAMEHOOKER have an .ini file named after their MAME rom name - or failing that, the shorthand name of the -rom used by DemulShooter for that game. So if you're configuring for Terminator 2 - Judgement Day in MAME, the file used will be term2.ini in the MAMEHOOKER/ini/MAME directory - likewise, if you're configuring for Sega Golden Gun being run in JConfig w/ DemulShooter, the file used will be sgg.ini, to match the DS commandline demulshooter.exe -target=ringwide -rom=sgg.
+- Games to be hooked into by MAMEHOOKER have an .ini file named after their MAME rom name - or failing that, the shorthand name of the -rom used by DemulShooter for that game. So if you're configuring for Terminator 2 - Judgement Day in MAME, the file used will be term2.ini in the MAMEHOOKER/ini/MAME directory - likewise, if you're configuring for Sega Golden Gun being run in JConfig w/ DemulShooter, the file used will be sgg.ini, to match the DS commandline demulshooter.exe -target=ringwide -rom=sgg.
 
 - MAME provides outputs natively, and are what MAMEHOOKER routes to PC devices, but it has to be manually enabled by changing the following setting in mame.ini to:
+
 #
 # OSD OUTPUT OPTIONS
 #
 output                    windows
-DemulShooter is needed to provide outputs for PC/Windows-based arcade games and other compatible things. Games in DemulShooter will usually provide a PX_CtmRecoil & PX_Damaged (PX = player number, i.e. P1 or P2); the former intended for solenoid, the latter intended for rumble.
+
+
+- DemulShooter is needed to provide outputs for PC/Windows-based arcade games and other compatible things. Games in DemulShooter will usually provide a PX_CtmRecoil & PX_Damaged (PX = player number, i.e. P1 or P2); the former intended for solenoid, the latter intended for rumble.
 Supermodel technically provides outputs natively, but it only provides lamp control and no other significant peripheral functionality.
 How does configuration files work?
 This is the basic anatomy of a MAMEHOOKER-compatible ini file - games can have either all of or less outputs available, and depends on the game whether they provide that output channel or not, but these are what you'll want to focus on mainly:
