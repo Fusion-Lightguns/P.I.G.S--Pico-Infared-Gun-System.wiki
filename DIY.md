@@ -43,6 +43,9 @@
 # Pin Outs
 ![PICO PINOUT](https://github.com/user-attachments/assets/2802a1c9-61ce-44ab-9f7b-56bff04e6c0d)
 
+![gx16-pin out_20241009_145758_0000](https://github.com/user-attachments/assets/2c1bf827-fedd-4f74-a270-c04d71d5ddb4)
+
+
 # Building
 
 ## General Building Tips
