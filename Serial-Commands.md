@@ -71,38 +71,40 @@ Supermodel technically provides outputs natively, but it only provides lamp cont
 This is the basic anatomy of a MAMEHOOKER-compatible ini file - games can have either all of or less outputs available, and depends on the game whether they provide that output channel or not, but these are what you'll want to focus on mainly:
 
 ### General Commands 
-- MameStart=
-- MameStop=
-- StateChange=
-- OnRotate=
-- OnPause=
+- `MameStart=`
+- `MameStop=`
+- `StateChange=`
+- `OnRotate=`
+- `OnPause=`
 
 ### Output Commands 
-- P1_LmpStart=
-- P2_LmpStart=
-- P1_LmpPanel=
-- P2_LmpPanel=
-- P1_GunRecoil=
-- P2_GunRecoil=
-- P1_GunMotor=
-- P2_GunMotor=
-- P1_Ammo=
-- P2_Ammo=
-- P1_Clip=
-- P2_Clip=
-- P1_CtmRecoil=
-- P2_CtmRecoil=
-- P1_Life=
-- P2_Life=
-- P1_Damaged=
-- P2_Damaged=
+- `P1_LmpStart=`
+- `P2_LmpStart=`
+- `P1_LmpPanel=`
+- `P2_LmpPanel=`
+- `P1_GunRecoil=`
+- `P2_GunRecoil=`
+- `P1_GunMotor=`
+- `P2_GunMotor=`
+- `P1_Ammo=`
+- `P2_Ammo=`
+- `P1_Clip=`
+- `P2_Clip=`
+- `P1_CtmRecoil=`
+- `P2_CtmRecoil=`
+- `P1_Life=`
+- `P2_Life=`
+- `P1_Damaged=`
+- `P2_Damaged=`
 
 We only care about two pieces here:
 
-MameStart
+`MameStart`
+
 The commands sent when the program is initially hooked and the game is started, and where we establish com ports used, open them, and send the codes to signal that the gun is in serial handoff mode - in that order.
 
-MameStop
+`MameStop`
+
 The commands sent when the program is closed, where the signals are sent to end serial communication with the gun and closes the COM port - in that order.
 
 The others in this section don't matter, for Lightguns at least.
@@ -110,25 +112,32 @@ The others in this section don't matter, for Lightguns at least.
 ## Output
 The meat and potatoes of the configuration, this is where we associate commands with the output 'channels' the game uses here.
 
-PX_LmpStart/LmpPanel, LmpBillboard
+`PX_LmpStart`/`LmpPanel`, `LmpBillboard`
+
 These correlate to the lamps/LEDs of the respective Start Buttons or the Panel of the original arcade cabinet corresponding to the player side, and the marquee lighting. For guns, you'll probably like to set the LmpStart for the LEDs.
 
-PX_GunRecoil
+'PX_GunRecoil'
+
 Correlates to the respective player's gun's recoil feedback, (usually) in the form of a solenoid, provided natively by the game. You'll want to use these for MAME, but skip this for DemulShooter as they might not have the effect you'll anticipate (Operation G.H.O.S.T. being an example where this doesn't work well).
 
-PX_GunMotor
+'PX_GunMotor'
+
 Correlates to the respective player's gun's rumble motor, provided natively by the game. This can either be the primary form of force feedback in some games (like Kidou Senshi Gundam: Spirits of Zeon), or used more conventionally as a subtle feedback during certain game events (as is the case in the Haunted Museum games).
 
-PX_CtmRecoil
+'PX_CtmRecoil'
+
 Correlates to the respective player's gun's custom solenoid feedback, provided by DemulShooter. This is the feedback channel for solenoids you'll want to be using if you're playing a native Windows game/arcade dump.
 
-PX_Damaged
+'PX_Damaged'
+
 Correlates to the respective player's gun's vibration feedback when they're damaged, provided by DemulShooter. If your game uses GunMotor already, you'll probably want to pick either one or the other, or else you won't be able to tell the difference!
 
-PX_Ammo/Clip/Life
-The number of the respective player's status. I believe these are used for seven-segment displays primarily, but Aliens Extermination used it originally for the Pulse Rifle's ammo counter. This is for extra peripherals of the arcade cabinet, not used by GUN4ALL.
+'PX_Ammo/Clip/Life'
 
-Opening, Writing to, and Closing COM Ports
+The number of the respective player's status. I believe these are used for seven-segment displays primarily, but Aliens Extermination used it originally for the Pulse Rifle's ammo counter. This is for extra peripherals of the arcade cabinet, not used by P.I.G.S.
+
+## Opening, Writing to, and Closing COM Ports
+
 Now that you know what the outputs are connected to, how do we use them?
 
 For MAMEHOOKER, any output we want will be sent to a COM port, and doing that is pretty simple: every command needs to start with either a COM port OPEN (cmo #), WRITE (cmw #), or CLOSE (cmc #) - where # is the port that it's directed to. Commands need to be done one at a time, with , (comma) telling MAMEHOOKER to do these in succession.
@@ -148,25 +157,31 @@ COM port CLOSE commands, therefore, does exactly that; starting with cmc, follow
 cmw 1 E, cmw 2 E, cmc 1, cmc 2
 ...this sends the serial END command to the gun, telling it that the PC is done handling force feedback and relents control over FF back to the gun's own routines, and then properly closes the channel thereafter.
 
-Light Gun Serial Commands
+## Light Gun Serial Commands
+
 The only other gun system that has MAMEHOOKER compatibility, GUN4IR, has seemingly established a common 'language', or a standardized set of shorthand strings that the gun looks for and responds to. IR-GUN4ALL does its best to replicate this by implementing the most important and relevant bits that we can use; for documentation purposes, the entire 'language' will be inscribed here, with GUN4ALL-specific notes where needed.
 
-S - Start Commands
+`S` - Start Commands
 Does what it says on the tin, starts the serial mode on the gun - GUN4ALL will detect this, flip the serialMode switch on, and light the board's builtin &/or external LED (if any) with a mid-intensity gray to indicate this switchover. The START command technically has "modes" that it defines:
 
-S0 - Start with solenoid enabled
-S1 - Start with rumble enabled
-S2 - Start with the RED LED enabled
-S3 - Start with the GREEN LED enabled
-S4 - Start with the BLUE LED enabled
-S6 - Start with everything enabled
+`S0` - Start with solenoid enabled
+
+`S1` - Start with rumble enabled
+
+`S2` - Start with the RED LED enabled
+
+`S3` - Start with the GREEN LED enabled
+
+`S4`- Start with the BLUE LED enabled
+
+`S6` - Start with everything enabled
 ...but it seems more like a suggestion than anything else as, again, it's the configuration's job to determine what devices it uses. The only thing GUN4ALL looks for is the S; everything else is irrelevant.
 
-E - End Command
+`E` - End Command
 Again, does what it says on the tin; signals the gun to exit serial mode and go back to handling its force feedback internally. Any force feedback ongoing will get shut off, and the LED will likewise turn off. There's only one kind of END command:
 
-E - Ends serial communication
-M - Mode Commands
+`E` - Ends serial communication
+`M` - Mode Commands
 These set different parameters on the gun to tell it how it should behave in the game. The different "modes" are:
 
 M1 - Offscreen Firing Mode
@@ -184,7 +199,7 @@ M8 - Autofire Mode
 x0 - Disabled
 x1 - Auto fire on
 x2 - Auto fire always on
-Currently (as of v3.0 - Rinko), GUN4ALL detects M1x2 to automatically toggle offscreen button shooting on for the game (both outside of and in serial handoff mode) and M8xY for toggling the gun's burst firing for x1 and full auto fire for x2 when outside of serial mode. M3 and M5 setting types are not implemented for various reasons.
+Currently P.I.G.S detects M1x2 to automatically toggle offscreen button shooting on for the game (both outside of and in serial handoff mode) and M8xY for toggling the gun's burst firing for x1 and full auto fire for x2 when outside of serial mode. M3 and M5 setting types are not implemented for various reasons.
 
 F - Force Feedback Commands
 These are the commands that will directly activate/deactivate the gun's peripherals. They are as follows:
