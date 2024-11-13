@@ -62,38 +62,41 @@ If you're using this with outputs provided by DemulShooter (make sure Outputs ar
 #
 output                    windows
 
-
+## Info
 - DemulShooter is needed to provide outputs for PC/Windows-based arcade games and other compatible things. Games in DemulShooter will usually provide a PX_CtmRecoil & PX_Damaged (PX = player number, i.e. P1 or P2); the former intended for solenoid, the latter intended for rumble.
 Supermodel technically provides outputs natively, but it only provides lamp control and no other significant peripheral functionality.
-How does configuration files work?
+
+## How does configuration files work?
+
 This is the basic anatomy of a MAMEHOOKER-compatible ini file - games can have either all of or less outputs available, and depends on the game whether they provide that output channel or not, but these are what you'll want to focus on mainly:
 
-[General]
-MameStart=
-MameStop=
-StateChange=
-OnRotate=
-OnPause=
-[Output]
-P1_LmpStart=
-P2_LmpStart=
-P1_LmpPanel=
-P2_LmpPanel=
-P1_GunRecoil=
-P2_GunRecoil=
-P1_GunMotor=
-P2_GunMotor=
-P1_Ammo=
-P2_Ammo=
-P1_Clip=
-P2_Clip=
-P1_CtmRecoil=
-P2_CtmRecoil=
-P1_Life=
-P2_Life=
-P1_Damaged=
-P2_Damaged=
-[General]
+### General Commands 
+- MameStart=
+- MameStop=
+- StateChange=
+- OnRotate=
+- OnPause=
+
+### Output Commands 
+- P1_LmpStart=
+- P2_LmpStart=
+- P1_LmpPanel=
+- P2_LmpPanel=
+- P1_GunRecoil=
+- P2_GunRecoil=
+- P1_GunMotor=
+- P2_GunMotor=
+- P1_Ammo=
+- P2_Ammo=
+- P1_Clip=
+- P2_Clip=
+- P1_CtmRecoil=
+- P2_CtmRecoil=
+- P1_Life=
+- P2_Life=
+- P1_Damaged=
+- P2_Damaged=
+
 We only care about two pieces here:
 
 MameStart
@@ -104,7 +107,7 @@ The commands sent when the program is closed, where the signals are sent to end 
 
 The others in this section don't matter, for Lightguns at least.
 
-[Output]
+## Output
 The meat and potatoes of the configuration, this is where we associate commands with the output 'channels' the game uses here.
 
 PX_LmpStart/LmpPanel, LmpBillboard
