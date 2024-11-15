@@ -1,9 +1,9 @@
 # Button Layout
 
-## Fusion Mini Layout 
-
 ## LG-42 Layout
 Coming soon .
+## Top Shot Mod Layout
+Coming Soon
 
 # Button Assignment 
 
