@@ -8,7 +8,7 @@
 - Build your lightgun. See more in **Building** at bottom of this page.
 - Secure LED emitters to screen/tv/monitor/whatever.
 - Plug in assembled gun .
-- When gun first plugged in it will auto go into calibrate mode. Calibrate for your screen with [calibrate instructions](#calibration)
+- When gun first plugged in it will auto go into calibrate mode. Calibrate for your screen with [calibrate instructions](https://github.com/Fusion-Lightguns/P.I.G.S--Pico-Infared-Gun-System/wiki/Calibration)
 - Download and open GUI if you desire .
 
 # Parts 
