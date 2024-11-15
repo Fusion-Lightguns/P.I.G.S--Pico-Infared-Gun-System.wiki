@@ -12,11 +12,11 @@
 - Make sure you can easily plug in your hub to PC/Pi or whatever . 
 
 # Hub Setup 
-- Plug USB into hub & PC/Pi using Player 1 spots .
+- Plug GX16 into hub & USB into PC/Pi using Player 1 spots .
 - Plug power supply into hub using player 1 spots. 
-Your power supply __MUST MATCH__ the gun setup. 
+Your power supply __MUST MATCH__ the gun setup. (working on a drop down so everything is 24v)
 __LG-42 is 24V.__
-__RP9 and Cabela's are 12V.__
+__Top Shot is 12V.__
 - Hub will handle everything inside just supply right power to it with barrel jack.
 
 # Lightgun Setup
@@ -27,5 +27,21 @@ __RP9 and Cabela's are 12V.__
 
 Coming soon 
 
+# Frontend Setup
+
+## Batocera Setup
+- As of v40 no setup is required for Fusion Lightguns on batocera.
+
+## Retrobat Setup
+- A Retrobat build setup for guns should work fine. 
+
+## General Setup
+- Fusion Lightguns act like a mouse & keyboard .
+- Watch videos on Lightgun setup for your frontend. Do them but with your Lightgun.
+- This is very hard to explain as so many variables.
+
+## I Dont wanna do all that. Any help?
+- I am currently working to get my guns "plug n play" with Scotty Retros Gun Image. Soon download it & enjoy.
+- I am working with other devs for easiest setup. 
 
 
