@@ -5,7 +5,7 @@
 - Windows
 - Linux
 
-## Frontends**
+## Frontends
 - Frontends
 - Retrobat-------------------------Windows PC
 - Retropie-------------------------Rasp Pi 4
