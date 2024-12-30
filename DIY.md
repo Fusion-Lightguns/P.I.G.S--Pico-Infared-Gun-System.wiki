@@ -43,7 +43,12 @@
 # Pin Outs
 ![PICO PINOUT](https://github.com/user-attachments/assets/2802a1c9-61ce-44ab-9f7b-56bff04e6c0d)
 
-[GX16-Pinout]
+## GX16 Pin Outs
+
+### GX16 6Pin Out
+![gx16-pin out_20241230_120526_0000](https://github.com/user-attachments/assets/f9b12e06-0618-4884-a9fa-62085f585d7a)
+
+### GX16 8Pin Out
 ![Copy of gx16-pin out_20241230_115117_0000](https://github.com/user-attachments/assets/c7123d13-07ad-4df6-afc6-ffa2396ad23e)
 
 
