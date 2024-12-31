@@ -1,7 +1,8 @@
 # Button Layout
 
 ## LG-42 Layout
-Coming soon .
+![A_B_20241231_142713_0000](https://github.com/user-attachments/assets/065b7303-8a34-4a56-876e-d9ed461c7ee8)
+
 ## Top Shot Mod Layout
 Coming Soon
 
