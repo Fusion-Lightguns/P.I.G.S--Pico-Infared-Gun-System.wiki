@@ -22,6 +22,7 @@ __Top Shot is 12V.__
 # Lightgun Setup
 - Screw GX16 into LightGun & into hub player 1 spot. 
 - (Optional) Open GUI and test everything. 
+- If using a cord only. Plug GX16 into LightGun. Plug USB into PC/Pi plug barrel jack into power supply, & gx16 to pedal (if you want).
 
 # Video Instructions 
 
@@ -30,7 +31,7 @@ Coming soon
 # Frontend Setup
 
 ## Batocera Setup
-- As of v40 no setup is required for Fusion Lightguns on batocera.
+- As of v41 no setup is required for Fusion Lightguns on batocera.
 
 ## Retrobat Setup
 - A Retrobat build setup for guns should work fine. 
