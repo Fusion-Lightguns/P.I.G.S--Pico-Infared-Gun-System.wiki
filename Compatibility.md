@@ -7,10 +7,10 @@
 
 ## Frontends
 - Frontends
-- Retrobat-------------------------Windows PC
-- Retropie-------------------------Rasp Pi 4
-- Recallbox------------------------Rasp Pi 4
-- Batocera-------------------------S905X3 TV Box, PC, & Pi 4
+- Retrobat-----------Windows PC
+- Retropie-----------Rasp Pi 4
+- Recallbox----------Rasp Pi 4
+- Batocera----Per setup in Batocera V41.
 
 ## Emulators
 - Retroarch
@@ -23,6 +23,19 @@
 - Daphne/Singe
 - Duckstation
 - & many more
+
+## IR LEDs 
+- Retro Shooter LEDs 
+- AliExpress  "Gun4IR LEDs"
+- 940 nm LED PCBs.  
+
+## LED Layouts 
+- Retro Shooter Layout .
+- Blamcon Layout .
+
+# Cables/Peripherals 
+- Fusion cables as of 1/1/25 are same set as Blamcon LighGuns.
+- Nunchucks are compatible as of 2/1/25.
 
 ## Extras 
 - MAMEHooker. Should work untested though.
