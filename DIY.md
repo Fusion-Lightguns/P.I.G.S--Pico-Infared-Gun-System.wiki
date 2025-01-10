@@ -58,6 +58,11 @@
 ### GX16 8Pin Out
 ![Copy of gx16-pin out_20241230_115117_0000](https://github.com/user-attachments/assets/c7123d13-07ad-4df6-afc6-ffa2396ad23e)
 
+# PCBs
+
+### Solenoid & Rumble V2 PCB 
+![Copy of Copy of gx16-pin out_20250110_172512_0000](https://github.com/user-attachments/assets/07765fac-8f18-4497-83c4-96577936c299)
+
 
 # Building
 
