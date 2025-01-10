@@ -48,6 +48,10 @@
 
 ## GX16 Pin Outs
 
+### GX16 4Pin Out
+![Copy of gx16-pin out_20250110_170050_0000](https://github.com/user-attachments/assets/1e0f4a95-14ed-4d5a-a460-565c07032817)
+
+
 ### GX16 6Pin Out
 ![gx16-pin out_20241230_120526_0000](https://github.com/user-attachments/assets/f9b12e06-0618-4884-a9fa-62085f585d7a)
 
