@@ -38,7 +38,7 @@
 - Nunchucks are compatible as of 2/1/25.
 - Foot Pedals.
     Any momentary pedal with two wires should work. The connection on cord is for a gx16 2 pin. 
-    For a easy "plug n play". [AliExpress](https://a.aliexpress.com/_mO52aur), [Amazon](
+    For a easy "plug n play". [AliExpress](https://a.aliexpress.com/_mO52aur).
 
 ## Extras 
 - MAMEHooker. Should work untested though.
