@@ -10,7 +10,7 @@
 - Retrobat-----------Windows PC
 - Retropie-----------Rasp Pi 4
 - Recallbox----------Rasp Pi 4
-- Batocera----Per setup in Batocera V41.
+- Batocera----Pre setup in Batocera V41.
 
 ## Emulators
 - Retroarch
@@ -40,7 +40,7 @@
     
      Any momentary pedal with two wires should work. The connection on cord is for a gx16 2 pin. 
     
-     For a easy "plug n play". [AliExpress](https://a.aliexpress.com/_mO52aur).
+     For a easy "plug n play" pedal [AliExpress Metal](https://a.aliexpress.com/_mO52aur).
 
 ## Extras 
 - MAMEHooker. Should work untested though.
