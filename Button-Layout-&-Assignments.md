@@ -58,10 +58,10 @@ Enter Pause Mode:
 - Hold **Calibrate** for 5 seconds
 
 Exit Pause Mode:
-- Press **Pedal** button.
+- Press **Calibrate** button.
 
 Cancel Calibration:
-- Press **Calibrate** Button.
+- Press **Pedal** Button.
 
 Skip the center calibration:
 - Press **Pump** Button
