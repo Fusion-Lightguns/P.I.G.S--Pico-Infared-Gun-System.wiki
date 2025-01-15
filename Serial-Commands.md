@@ -20,7 +20,7 @@ _**To interact with the saving, the following codes are provided:**_
 # M.A.M.E HOOKER 
 
 ## Info
-- I am currently working on developing/testing this.
+- I am currently working on developing/testing this. I am now working with Scott Ocana to provide info files for you. 
 - [MAMEHOOKER](http://dragonking.arcadecontrols.com/static.php?page=aboutmamehooker) controls force feedback capabilities using .ini files (herein referred to as "configuration files") in MAMEHOOKER/ini/MAME. 
 
 
@@ -116,23 +116,23 @@ The meat and potatoes of the configuration, this is where we associate commands 
 
 These correlate to the lamps/LEDs of the respective Start Buttons or the Panel of the original arcade cabinet corresponding to the player side, and the marquee lighting. For guns, you'll probably like to set the LmpStart for the LEDs.
 
-'PX_GunRecoil'
+`PX_GunRecoil`
 
 Correlates to the respective player's gun's recoil feedback, (usually) in the form of a solenoid, provided natively by the game. You'll want to use these for MAME, but skip this for DemulShooter as they might not have the effect you'll anticipate (Operation G.H.O.S.T. being an example where this doesn't work well).
 
-'PX_GunMotor'
+`PX_GunMotor`
 
 Correlates to the respective player's gun's rumble motor, provided natively by the game. This can either be the primary form of force feedback in some games (like Kidou Senshi Gundam: Spirits of Zeon), or used more conventionally as a subtle feedback during certain game events (as is the case in the Haunted Museum games).
 
-'PX_CtmRecoil'
+`PX_CtmRecoil`
 
 Correlates to the respective player's gun's custom solenoid feedback, provided by DemulShooter. This is the feedback channel for solenoids you'll want to be using if you're playing a native Windows game/arcade dump.
 
-'PX_Damaged'
+`PX_Damaged`
 
 Correlates to the respective player's gun's vibration feedback when they're damaged, provided by DemulShooter. If your game uses GunMotor already, you'll probably want to pick either one or the other, or else you won't be able to tell the difference!
 
-'PX_Ammo/Clip/Life'
+`PX_Ammo/Clip/Life`
 
 The number of the respective player's status. I believe these are used for seven-segment displays primarily, but Aliens Extermination used it originally for the Pulse Rifle's ammo counter. This is for extra peripherals of the arcade cabinet, not used by P.I.G.S.
 
@@ -144,22 +144,20 @@ For MAMEHOOKER, any output we want will be sent to a COM port, and doing that is
 
 COM port OPEN commands start with cmo, followed by the port number, then followed by a string that initializes the com port environment. For simplicity sake,
 
-cmo 1 baud=9600_parity=N_data=8_stop=1, cmo 2 baud=9600_parity=N_data=8_stop=1,
+`cmo 1 baud=9600_parity=N_data=8_stop=1`, `cmo 2 baud=9600_parity=N_data=8_stop=1`,
 ...is what you'll be using in MameStart to open COM1 and COM2. But this won't do anything on its own - we need to actually be able to send commands.
 
 COM port WRITE commands start with cmw, followed by the port number, then followed by the "message" you'll be sending for the gun to process. The gun needs to be signaled that the PC wants to let it hand control over, so after the cmo COM open commands, we write:
 
-cmw 1 S, cmw 2 S,
+`cmw 1 S`, `cmw 2 S`,
 ...this sends a basic start command to the gun, which signals it to enter serial handoff mode. We do the same, only with a different command, for the MameStop line for when we're ending communication...
 
 COM port CLOSE commands, therefore, does exactly that; starting with cmc, followed by the port number, this closes the communication channel for the port. So for MameStop, we'll instead use:
 
-cmw 1 E, cmw 2 E, cmc 1, cmc 2
+`cmw 1 E`, `cmw 2 E`, `cmc 1`, `cmc 2`
 ...this sends the serial END command to the gun, telling it that the PC is done handling force feedback and relents control over FF back to the gun's own routines, and then properly closes the channel thereafter.
 
 ## Light Gun Serial Commands
-
-The only other gun system that has MAMEHOOKER compatibility, GUN4IR, has seemingly established a common 'language', or a standardized set of shorthand strings that the gun looks for and responds to. IR-GUN4ALL does its best to replicate this by implementing the most important and relevant bits that we can use; for documentation purposes, the entire 'language' will be inscribed here, with GUN4ALL-specific notes where needed.
 
 `S` - Start Commands
 Does what it says on the tin, starts the serial mode on the gun - GUN4ALL will detect this, flip the serialMode switch on, and light the board's builtin &/or external LED (if any) with a mid-intensity gray to indicate this switchover. The START command technically has "modes" that it defines:
@@ -181,72 +179,114 @@ Does what it says on the tin, starts the serial mode on the gun - GUN4ALL will d
 Again, does what it says on the tin; signals the gun to exit serial mode and go back to handling its force feedback internally. Any force feedback ongoing will get shut off, and the LED will likewise turn off. There's only one kind of END command:
 
 `E` - Ends serial communication
+
 `M` - Mode Commands
 These set different parameters on the gun to tell it how it should behave in the game. The different "modes" are:
 
-M1 - Offscreen Firing Mode
-x0 - Disabled
-x1 - Fire in bottom-left corner
-x2 - Offscreen Button Mode enabled (i.e. offscreen trigger pulls generates a Right Click instead of a Left Click)
-x3 - "True Offscreen Firing mode" enabled (i have no idea what this means)
-M3 - Aspect Ratio correction
-x0 - Fullscreen
-x1 - 4:3 mode
-M5 - Auto Reload
-x0 - Disabled
-x1 - Enabled
-M8 - Autofire Mode
-x0 - Disabled
-x1 - Auto fire on
-x2 - Auto fire always on
-Currently P.I.G.S detects M1x2 to automatically toggle offscreen button shooting on for the game (both outside of and in serial handoff mode) and M8xY for toggling the gun's burst firing for x1 and full auto fire for x2 when outside of serial mode. M3 and M5 setting types are not implemented for various reasons.
+`M1` - **Offscreen Firing Mode**
 
-F - Force Feedback Commands
+`x0` - Disabled
+
+`x1` - Fire in bottom-left corner
+
+`x2` - Offscreen Button Mode enabled (i.e. offscreen trigger pulls generates a Right Click instead of a Left Click)
+
+`x3` - "True Offscreen Firing mode" enabled (i have no idea what this means)
+
+`M3` - **Aspect Ratio correction**
+
+`x0` - Fullscreen
+
+`x1` - 4:3 mode
+
+
+`M5` - **Auto Reload**
+
+`x0` - Disabled
+
+`x1` - Enabled
+
+
+`M8` - **Autofire Mode**
+
+`x0` - Disabled
+
+`x1` - Auto fire on
+
+`x2` - Auto fire always on
+
+Currently P.I.G.S detects `M1x2` to automatically toggle offscreen button shooting on for the game (both outside of and in serial handoff mode) and `M8xY` for toggling the gun's burst firing for x1 and full auto fire for x2 when outside of serial mode. M3 and M5 setting types are not implemented for various reasons.
+
+`F` - Force Feedback Commands
 These are the commands that will directly activate/deactivate the gun's peripherals. They are as follows:
 
-F0 - Solenoid
-x0 - Off
-x1 - On
-x2 - Pulse
-x# - Number of pulses, from 0 (none) to 255 (too many)
-F1 - Rumble
-x0 - Off
-x1 - On
-x2 - Pulse
-x# - Number of pulses, from 0 (none) to 255 (too many)
-F2 - RGB Red Channel
-F3 - RGB Green Channel
-F4 - RGB Blue Channel
-x0 - Off
-x1 - On
-x# - Strength of color, from 0 (off) to 255 (full intensity)
-x2 - Pulse
-x# - Number of pulses, from 0 (none) to 255 (too many)
-The peripheral on/off signals are pretty straightforward, but the pulses bit is the amount that the gun itself is supposed to "pulse" the specific peripheral for on its own - or an automated ramping/descending action of each bit, where appropriate. GUN4ALL supports all of these commands, though the LED emitter, in this case, currently, will be reflected on the board's builtin DotStar/NeoPixel, if available.
+`F0` - **Solenoid**
+
+`x0` - Off
+
+`x1` - On
+
+`x2` - Pulse
+
+`x#` - Number of pulses, from 0 (none) to 255 (too many)
+
+
+
+`F1` - **Rumble**
+
+`x0` - Off
+
+`x1` - On
+
+`x2` - Pulse
+
+`x#` - Number of pulses, from 0 (none) to 255 (too many)
+
+
+`F2` - RGB Red Channel
+
+`F3` - RGB Green Channel
+
+`F4` - RGB Blue Channel
+
+`x0` - Off
+
+`x1` - On
+
+`x#` - Strength of color, from 0 (off) to 255 (full intensity)
+
+`x2` - Pulse
+
+`x#` - Number of pulses, from 0 (none) to 255 (too many)
+
+The peripheral on/off signals are pretty straightforward, but the pulses bit is the amount that the gun itself is supposed to "pulse" the specific peripheral for on its own - or an automated ramping/descending action of each bit, where appropriate. PIGS supports all of these commands, though the LED emitter, in this case, currently, will be reflected on the board's builtin DotStar/NeoPixel, if available.
 
 These commands can be combined - so if you want to have a command both pull the solenoid and start the motor, you'll make that command:
 
-cmw # F0x1xF1x1
+`cmw # F0x1xF1x1`
+
+
 However, these are just for set states - many of these games have different states that each output channel can be in. This is where you'll want to use...
 
 MAMEHOOKER's Pipe & State Modifiers
-For example, you want the P1_CtmRecoil to flip the solenoid on and off, depending on if a shot is happening. It's a very straightforward output, but it has two states - on and off. MAMEHOOKER takes care of both engaging and disabling peripherals, but there's only one line for each channel, right?
+For example, you want the `P1_CtmRecoil` to flip the solenoid on and off, depending on if a shot is happening. It's a very straightforward output, but it has two states - on and off. MAMEHOOKER takes care of both engaging and disabling peripherals, but there's only one line for each channel, right?
 
-This is where the %s% modifier comes in handy; when used, MAMEHOOKER will automatically substitute %s% for the on/off bit of that output channel. So our basic solenoid channel would look something like:
+This is where the `%s%` modifier comes in handy; when used, MAMEHOOKER will automatically substitute `%s%` for the on/off bit of that output channel. So our basic solenoid channel would look something like:
 
-cmw 1 F0x%s%
-This will essentially act as both F0x0 (solenoid disable) and F0x1 (solenoid enable), determined by the state it should be in as determined by the game.
+`cmw 1 F0x%s%`
+
+This will essentially act as both `F0x0` (solenoid disable) and `F0x1` (solenoid enable), determined by the state it should be in as determined by the game.
 
 That's great and all for the FF, but what about the LEDs? What if you want them to pulse? Well, a game doesn't normally provide a 2 state bit (as far as I'm aware), but we can substitute what the "on" and "off" functions do without necessarily having to match the state bit sent by the game!
 
 This is why | exists; when used, it will indicate to MAMEHOOKER that these are different commands used for different states of this output channel, and we can individually define what these states do. So if you want the green LED to only pulse when the start button lamp is set on, you would do:
 
-cmw 1 F3x0|cmw 1 F3x2x1
+`cmw 1 F3x0`|`cmw 1 F3x2x1`
+
 The left side in this case corresponds to "off", the right side to "on". So when the Start button lamp would turn on, it sends a pulse signal to the green RGB emitter channel - otherwise, sends a green RGB off command. Or, if you want the LED to be used to correspond to the player's health, like for DemulShooter's P1_Health output channel, you would do:
 
-cmw 1 F2x1x255|cmw 1 F2x1x150|cmw 1 F2x1x50|cmw 1 F3x1x100|cmw 1 F3x1x255
+`cmw 1 F2x1x255`|`cmw 1 F2x1x150`|`cmw 1 F2x1x50`|`cmw 1 F3x1x100`|`cmw 1 F3x1x255`
 This means, from left to right, set the Red LED all the way on, semi-on, dimly lit, then the Green LED goes semi-on, then all the way on to correspond to the player having 1 to 5 hitpoints left in that order.
 
 How do you find this out? Well, that's where the game-specific research comes in. If you don't have a pre-fabbed configuration file for the game you want to have outputs, you'll have to make it yourself; MAMEHOOKER's main window, also known as the Debug Window, will display the game's outputs (if any available/detected) and their states as the game is being played. So you'll have to play the game through (preferably in windowed mode, with the MAMEHOOK debug window visible), note the output channels, and what states they can be in, and then configure the ones you want to make use of for each possible state they can be in.
 
-Yeah, that takes work, and you can probably guess why these aren't in great abundance.
