@@ -28,5 +28,5 @@ When in pause mode below [Pause Mode Buttons](#pause-mode-buttons) become active
 # Notes
 
 * Calibration can be cancelled during any step by pressing **Calibrate**. The gun will return to pause mode without saving if you cancel the calibration.
-* Pause Mode can be exited at anytime by pressing **Pump Button**. 
+* Pause Mode can be exited at anytime by pressing **Calibrate  Button**. 
 
