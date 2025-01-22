@@ -34,6 +34,9 @@ https://youtu.be/dOEIXHzfTwI?si=uTNbrUa9jUwKcYlM
 - MAME & TecknoParrot 
 https://youtu.be/bGrApuFEAQc?si=ShG1HYnJ3hqdIWCg
 
+- Calibration 
+https://youtu.be/fp3pJWuvZPk?si=dA1QJKzghpudXpmk
+
 # Frontend Setup
 
 ## Batocera Setup
