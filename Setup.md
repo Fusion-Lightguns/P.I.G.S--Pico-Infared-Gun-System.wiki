@@ -28,7 +28,11 @@ __Top Shot is 12V.__
 
 # Video Instructions 
 
-Coming soon 
+- Change Player#
+https://youtu.be/dOEIXHzfTwI?si=uTNbrUa9jUwKcYlM
+
+- MAME & TecknoParrot 
+https://youtu.be/bGrApuFEAQc?si=ShG1HYnJ3hqdIWCg
 
 # Frontend Setup
 
