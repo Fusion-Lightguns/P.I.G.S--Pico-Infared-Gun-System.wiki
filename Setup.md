@@ -11,20 +11,21 @@
 - In your play Area you will need decent room to move around. 
 - Make sure you have at least 6 feet cleared in front of your TV/arcade or whatever . 
 - Avoid areas with other IR LEDs . Such as security cameras. 
-- Make sure you can easily plug in your hub to PC/Pi or whatever . 
+- Make sure you can easily plug in your hub or lightgun to PC/Pi or whatever . 
 
 # Hub Setup 
 - Plug GX16 into hub & USB into PC/Pi using Player 1 spots .
 - Plug power supply into hub using player 1 spots. 
-Your power supply __MUST MATCH__ the gun setup. (working on a drop down so everything is 24v)
-__LG-42 is 24V.__
-__Top Shot is 12V.__
 - Hub will handle everything inside just supply right power to it with barrel jack.
-
-# Lightgun Setup
 - Screw GX16 into LightGun & into hub player 1 spot. 
 - (Optional) Open GUI and test everything. 
-- If using a cord only. Plug GX16 into LightGun. Plug USB into PC/Pi plug barrel jack into power supply, & gx16 to pedal (if you want).
+- (Optional) Screw GX16 2pin into pedal spot on hub.
+
+# Cord Only (No hub)
+- Screw GX16 into Lightgun.
+- Plug USB into PC. 
+- Plug barrel jack into solenoid power supply.
+- (Optional) Plug gx16 2 pin into pedal spot on cord if you want. 
 
 # Video Instructions 
 
