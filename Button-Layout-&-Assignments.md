@@ -45,8 +45,8 @@ Coming Soon
 
  **Player 4**
 
-- A ------- F ------- Gamepad A 
-- B ------- G ------ Gamepad B 
+- A ------- E ------- Gamepad A 
+- B ------- F ------ Gamepad B 
 - C ------- Mouse5 ------ Gamepad Left Bumper
 - Start --- #4 ---------- Gamepad Start 
 - Select -- #8 ---------- Gamepad Select 
