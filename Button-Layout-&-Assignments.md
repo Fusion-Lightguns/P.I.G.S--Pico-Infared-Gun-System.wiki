@@ -63,11 +63,8 @@ Exit Pause Mode:
 Cancel Calibration:
 - Press **Pedal** Button.
 
-Skip the center calibration:
-- Press **Pump** Button
-
 Save preferences to non-volatile memory:
-- Press **Start** & **Select** buttons at the same time
+- Press **Start** button.
 
 ## Camera Sensitivity 
 Increase IR sensitivity:
@@ -86,8 +83,6 @@ Average Modes
 
 ## Toggles 
 
-Toggle offscreen button mode in software:
-- Press **Start** button.
 
 Toggle solenoid auto fire speed 
 - Press **Select** button.
@@ -102,8 +97,8 @@ Toggle solenoid in software:
 ## Extras
 
 Exit Game(Escape Key)
-- Press & hold Pump & then pres B. 
+- Press pump button & B button same time . 
 
 Options/Menu(Tab Key )
-- Press and hold pump then press A . 
+- Press pump button & A button same time. 
 
