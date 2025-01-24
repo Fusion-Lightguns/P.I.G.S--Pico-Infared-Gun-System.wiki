@@ -6,9 +6,7 @@
 ## Top Shot Mod Layout
 Coming Soon
 
-# Button Assignment 
-
-## Regular Buttons
+# Regular Buttons Assignment
 
 **Universal**
 - Trigger - Mouse 1 ----- Gamepad Right Trigger
@@ -52,7 +50,7 @@ Coming Soon
 - Select -- #8 ---------- Gamepad Select 
 
 
-## Pause Mode Buttons
+# Pause Mode Buttons Assignment
 
 Enter Pause Mode:
 - Hold **Calibrate** for 5 seconds
@@ -97,8 +95,14 @@ Toggle solenoid in software:
 ## Extras
 
 Exit Game(Escape Key)
-- Press pump button & B button same time . 
+- Press **Pump** button & **B** button same time . 
 
 Options/Menu(Tab Key )
-- Press pump button & A button same time. 
+- Press **Pump** button & **A** button same time. 
 
+
+# Off Screen Button Assignments
+
+- When aiming off screen **Start** acts like **Pump** (Mouse Right).
+
+- When aiming off screen **Select** acts like **Pedal** (Mouse Middle).
