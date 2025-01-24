@@ -35,7 +35,7 @@
 
 # Cables/Peripherals 
 - Fusion cables as of 1/1/25 are same set as Blamcon LighGuns.
-- Nunchucks are compatible as of 2/1/25.
+- Nunchucks are compatible as of **/**/25.
 - Foot Pedals.
     
      Any momentary pedal with two wires should work. The connection on cord is for a gx16 2 pin. 
