@@ -21,23 +21,23 @@ Coming Soon
  **Player 1**
 
 - A ------- Enter ------- Gamepad A 
-- B ------- Escape ------ Gamepad B 
+- B ------- Backspace ------ Gamepad B 
 - C ------- Mouse5 ------ Gamepad Left Bumper
 - Start --- #1 ---------- Gamepad Start 
 - Select -- #5 ---------- Gamepad Select 
 
 **Player 2**
 
-- A ------- W ------- Gamepad A 
-- B ------- Backspace ------ Gamepad B 
+- A ------- A ------- Gamepad A 
+- B ------- B ------ Gamepad B 
 - C ------- Mouse5 ------ Gamepad Left Bumper
 - Start --- #2 ---------- Gamepad Start 
 - Select -- #6 ---------- Gamepad Select 
 
  **Player 3**
 
-- A ------- A ------- Gamepad A 
-- B ------- Page UP ------ Gamepad B 
+- A ------- C ------- Gamepad A 
+- B ------- D ------ Gamepad B 
 - C ------- Mouse5 ------ Gamepad Left Bumper
 - Start --- #3 ---------- Gamepad Start 
 - Select -- #7 ---------- Gamepad Select 
@@ -45,8 +45,8 @@ Coming Soon
 
  **Player 4**
 
-- A ------- S ------- Gamepad A 
-- B ------- Page Down ------ Gamepad B 
+- A ------- F ------- Gamepad A 
+- B ------- G ------ Gamepad B 
 - C ------- Mouse5 ------ Gamepad Left Bumper
 - Start --- #4 ---------- Gamepad Start 
 - Select -- #8 ---------- Gamepad Select 
@@ -69,19 +69,22 @@ Skip the center calibration:
 Save preferences to non-volatile memory:
 - Press **Start** & **Select** buttons at the same time
 
+## Camera Sensitivity 
 Increase IR sensitivity:
 - Press **Up** buton.
 
 Decrease IR sensitivity:
 - Press **Down** button.
 
-Select a run mode:
+## Select a run mode:
 
 Run Mode Normal
 - Press **Left** button.
 
 Average Modes
 - Press **Right** button.
+
+## Toggles 
 
 Toggle offscreen button mode in software:
 - Press **Start** button.
@@ -95,4 +98,12 @@ Toggle rumble in software:
 Toggle solenoid in software:
 - Press **B** button.
 
+
+## Extras
+
+Exit Game(Escape Key)
+- Press & hold Pump & then pres B. 
+
+Options/Menu(Tab Key )
+- Press and hold pump then press A . 
 
