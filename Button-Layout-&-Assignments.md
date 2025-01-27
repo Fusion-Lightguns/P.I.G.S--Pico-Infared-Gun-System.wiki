@@ -59,7 +59,7 @@ Exit Pause Mode:
 - Press **Calibrate** button.
 
 Cancel Calibration:
-- Press **Pedal** Button.
+- Press **Pump** button.
 
 Save preferences to non-volatile memory:
 - Press **Start** button.
@@ -70,14 +70,6 @@ Increase IR sensitivity:
 
 Decrease IR sensitivity:
 - Press **Down** button.
-
-## Select a run mode:
-
-Run Mode Normal
-- Press **Left** button.
-
-Average Modes
-- Press **Right** button.
 
 ## Toggles 
 
@@ -91,6 +83,12 @@ Toggle rumble in software:
 Toggle solenoid in software:
 - Press **B** button.
 
+Toggle Burst fire in software:
+- Press **Left** button.
+
+Toggle Auto fire in software:
+- Press **Right** button. 
+
 
 ## Extras
 
@@ -103,6 +101,8 @@ Options/Menu(Tab Key )
 
 # Off Screen Button Assignments
 
-- When aiming off screen **Start** acts like **Pump** (Mouse Right).
+- When aiming off screen **Pump** acts like **Start**.
 
-- When aiming off screen **Select** acts like **Pedal** (Mouse Middle).
+- When aiming off screen **Pedal** acts like **Select**.
+
+-When aiming off screen **trigger** acts like **Pump** (Mouse 2).
