@@ -105,4 +105,4 @@ Options/Menu(Tab Key )
 
 - When aiming off screen **Pedal** acts like **Select**.
 
--When aiming off screen **trigger** acts like **Pump** (Mouse 2).
+- When aiming off screen **trigger** acts like **Pump** (Mouse 2).
