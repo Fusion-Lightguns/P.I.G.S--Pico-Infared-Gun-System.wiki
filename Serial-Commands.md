@@ -1,22 +1,6 @@
 
 # Communicating with your Lightgun
 
-_**These toggles are all prepended with the type code X (capital X), and are as follows (codes in [brackets] means they are optional)**_
-- **XA[L/R]**: Toggles on and off Analog Output mode (v3.0+), making the gun report its position as a joystick X/Y update instead of the mouse. The L/R determines which analog stick axis' that the gun position is output to - L = Left Stick (X/Y), R = Right Stick (Rx/Ry).
-- **XP**: Toggles the gun into and out of Pause Mode.
-- **XT**: toggles the gun into Processing mode, for use with the SAMCO Processing test sketch.
-- **XC[#]**: Sets the gun into calibration mode. This applies to the user's currently selected calibration profile; adding a number (from 1-4) prompts the gun to switch to that profile and calibrate it instead.
-- **XR#**: Sets the gun's player mappings to the number defined here, where # is a value from 1-4 - this namely remaps Start/Select to num1/5, num2/6, num3/7, or num4/8.
-- **XS**: Saves calibration and general preferences to the gun's internal memory (the same as pressing Start + Select in pause mode).
-- **X#**: (just a capital X followed by a number from 1-4): Sets the gun to that calibration profile number.
-These are not specifically designed for MAMEHOOKER (though can be used that way), so much as for Linux users who have easier access to writing to COM ports via scripting, as no such program exists for non-Windows platforms or outside of Wine.
-
-# Configuring Lightgun settings
-
-_**To interact with the saving, the following codes are provided:**_
-- **X**: Clears the EEPROM, effectively resetting the board to the firmware's builtin defaults.
-- **Xl**: Reads from the EEPROM and prints out all the settings currently saved, mostly for debugging.
-
 # M.A.M.E HOOKER 
 
 ## Info
@@ -160,64 +144,28 @@ COM port CLOSE commands, therefore, does exactly that; starting with cmc, follow
 ## Light Gun Serial Commands
 
 `S` - Start Commands
-Does what it says on the tin, starts the serial mode on the gun - GUN4ALL will detect this, flip the serialMode switch on, and light the board's builtin &/or external LED (if any) with a mid-intensity gray to indicate this switchover. The START command technically has "modes" that it defines:
-
-`S0` - Start with solenoid enabled
-
-`S1` - Start with rumble enabled
-
-`S2` - Start with the RED LED enabled
-
-`S3` - Start with the GREEN LED enabled
-
-`S4`- Start with the BLUE LED enabled
-
-`S6` - Start with everything enabled
-...but it seems more like a suggestion than anything else as, again, it's the configuration's job to determine what devices it uses. The only thing GUN4ALL looks for is the S; everything else is irrelevant.
 
 `E` - End Command
-Again, does what it says on the tin; signals the gun to exit serial mode and go back to handling its force feedback internally. Any force feedback ongoing will get shut off, and the LED will likewise turn off. There's only one kind of END command:
 
-`E` - Ends serial communication
+** Mode Commands **
 
-`M` - Mode Commands
-These set different parameters on the gun to tell it how it should behave in the game. The different "modes" are:
+`MF` - **Fire Mode**
 
-`M1` - **Offscreen Firing Mode**
+`x0` - Single Fire Mode
 
-`x0` - Disabled
+`x1` - Burst Fire Mode
 
-`x1` - Fire in bottom-left corner
+`x2` - Auto Fire Mode
 
-`x2` - Offscreen Button Mode enabled (i.e. offscreen trigger pulls generates a Right Click instead of a Left Click)
+** Joystick Commands**
 
-`x3` - "True Offscreen Firing mode" enabled (i have no idea what this means)
+- **XA[L/R]**: Toggles on and off Analog Output mode (v3.0+), making the gun report its position as a joystick X/Y update instead of the mouse. The L/R determines which analog stick axis' that the gun position is output to - L = Left Stick (X/Y), R = Right Stick (Rx/Ry).
 
-`M3` - **Aspect Ratio correction**
-
-`x0` - Fullscreen
-
-`x1` - 4:3 mode
+** Player # Commands**
+- **XR#**: Sets the gun's player mappings to the number defined here, where # is a value from 1-4 - this namely remaps Start/Select to num1/5, num2/6, num3/7, or num4/8.
 
 
-`M5` - **Auto Reload**
-
-`x0` - Disabled
-
-`x1` - Enabled
-
-
-`M8` - **Autofire Mode**
-
-`x0` - Disabled
-
-`x1` - Auto fire on
-
-`x2` - Auto fire always on
-
-Currently P.I.G.S detects `M1x2` to automatically toggle offscreen button shooting on for the game (both outside of and in serial handoff mode) and `M8xY` for toggling the gun's burst firing for x1 and full auto fire for x2 when outside of serial mode. M3 and M5 setting types are not implemented for various reasons.
-
-`F` - Force Feedback Commands
+** Feedback Commands**
 These are the commands that will directly activate/deactivate the gun's peripherals. They are as follows:
 
 `F0` - **Solenoid**
@@ -228,9 +176,6 @@ These are the commands that will directly activate/deactivate the gun's peripher
 
 `x2` - Pulse
 
-`x#` - Number of pulses, from 0 (none) to 255 (too many)
-
-
 
 `F1` - **Rumble**
 
@@ -239,8 +184,6 @@ These are the commands that will directly activate/deactivate the gun's peripher
 `x1` - On
 
 `x2` - Pulse
-
-`x#` - Number of pulses, from 0 (none) to 255 (too many)
 
 
 `F2` - RGB Red Channel
@@ -259,11 +202,7 @@ These are the commands that will directly activate/deactivate the gun's peripher
 
 `x#` - Number of pulses, from 0 (none) to 255 (too many)
 
-The peripheral on/off signals are pretty straightforward, but the pulses bit is the amount that the gun itself is supposed to "pulse" the specific peripheral for on its own - or an automated ramping/descending action of each bit, where appropriate. PIGS supports all of these commands, though the LED emitter, in this case, currently, will be reflected on the board's builtin DotStar/NeoPixel, if available.
-
-These commands can be combined - so if you want to have a command both pull the solenoid and start the motor, you'll make that command:
-
-`cmw # F0x1xF1x1`
+PIGS supports all of these commands, though the LED emitter, in this case, currently, will be reflected on the board's builtin DotStar/NeoPixel, if available.
 
 
 However, these are just for set states - many of these games have different states that each output channel can be in. This is where you'll want to use...
