@@ -55,7 +55,8 @@
 ![gx16-pin out_20241230_120526_0000](https://github.com/user-attachments/assets/f9b12e06-0618-4884-a9fa-62085f585d7a)
 
 ### GX16 8Pin Out
-![Copy of gx16-pin out_20241230_115117_0000](https://github.com/user-attachments/assets/c7123d13-07ad-4df6-afc6-ffa2396ad23e)
+![gx16-pin out_20250212_205151_0000](https://github.com/user-attachments/assets/6535866e-4a80-44dc-82d3-fba9e79a3fea)
+
 
 # PCBs
 
