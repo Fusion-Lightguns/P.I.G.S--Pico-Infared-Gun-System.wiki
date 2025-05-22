@@ -4,8 +4,8 @@
 # M.A.M.E HOOKER 
 
 ## Info
-- I am currently working on developing/testing this. I am now working with Scott Ocana to provide info files for you. 
-- [MAMEHOOKER](http://dragonking.arcadecontrols.com/static.php?page=aboutmamehooker) controls force feedback capabilities using .ini files (herein referred to as "configuration files") in MAMEHOOKER/ini/MAME. 
+Serial Commands allow your gun to be "controlled" by the game. 
+The two most common ones are [MAMEHOOKER](http://dragonking.arcadecontrols.com/static.php?page=aboutmamehooker) & [HOOK OF THE REAPER](https://github.com/6Bolt/Hook-Of-The-Reaper) c
 
 
 ## Setup:
