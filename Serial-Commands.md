@@ -4,14 +4,13 @@
 # M.A.M.E HOOKER 
 
 ## Info
-Serial Commands allow your gun to be "controlled" by the game. 
-The two most common ones are [MAMEHOOKER](http://dragonking.arcadecontrols.com/static.php?page=aboutmamehooker) & [HOOK OF THE REAPER](https://github.com/6Bolt/Hook-Of-The-Reaper) c
-
+- Serial Commands allow your gun to be "controlled" by the game. 
+- The two most common ones are [MAMEHOOKER](http://dragonking.arcadecontrols.com/static.php?page=aboutmamehooker) & [HOOK OF THE REAPER](https://github.com/6Bolt/Hook-Of-The-Reaper)(HOTR).
+- (Using Mamehooker or HOTR) Games to be hooked into have an .ini file named after their MAME rom name - or failing that, the shorthand name of the -rom used by DemulShooter for that game. So if you're configuring for Terminator 2 - Judgement Day in MAME, the file used will be term2.ini in the MAMEHOOKER/ini/MAME directory - likewise, if you're configuring for Sega Golden Gun being run in JConfig w/ DemulShooter, the file used will be sgg.ini, to match the DS commandline demulshooter.exe -target=ringwide -rom=sgg.
+- MAME provides outputs natively, and are what MAMEHOOKER or HOTR routes to PC devices, but it has to be manually enabled by changing the following setting in mame.ini to:
 
 ## Setup:
 - On Windows, MAMEHOOKER requires running with Administrative privileges.
-- On Linux, MAMEHOOKER requires a wineprefix with the vbrun6 (Visual Basic 6 Runtime) winetricks verb. This will only work with games running in the same prefix and, obviously, only works with Windows games run through Wine. There is no such outputs support in any native Linux program or emulator.
-
 - To have MAMEHOOKER "communicate" with the gun, you'll have to make sure the Arduino's COM port is mapped relative to its intended player number - so if your gun is intended to be Player 1, it has to be COM1, Player 2 is COM2, etc. Mamehooker will only see up to COM4, and it's expected that your gun is dedicated to the appropriate slot.
 
 ### Set COM Ports
@@ -30,16 +29,6 @@ The two most common ones are [MAMEHOOKER](http://dragonking.arcadecontrols.com/s
 
 - When finished, click OK on the Advanced settings window, and OK on the driver properties window.
 
-#### Linux:
-
-- The Wineprefix that Mamehook's running in just needs to have these assigned registry keys in the Wine Registry, in HKEY_LOCAL_MACHINE\Software\Wine\Ports - where ttyACM# is the serial device of the Arduino, and ttyS0 is built into Linux by default (and normally takes the place of COM1, hence the need to redefine them here). WineReg
-If you're using this with outputs provided by DemulShooter (make sure Outputs are enabled in DemulShooter_GUI.exe), Mamehook needs to start and have its icon in the system tray first before DS starts, followed by the game.
-
-## How does MAMEHOOKER work?
-
-- Games to be hooked into by MAMEHOOKER have an .ini file named after their MAME rom name - or failing that, the shorthand name of the -rom used by DemulShooter for that game. So if you're configuring for Terminator 2 - Judgement Day in MAME, the file used will be term2.ini in the MAMEHOOKER/ini/MAME directory - likewise, if you're configuring for Sega Golden Gun being run in JConfig w/ DemulShooter, the file used will be sgg.ini, to match the DS commandline demulshooter.exe -target=ringwide -rom=sgg.
-
-- MAME provides outputs natively, and are what MAMEHOOKER routes to PC devices, but it has to be manually enabled by changing the following setting in mame.ini to:
 
 #
 # OSD OUTPUT OPTIONS
